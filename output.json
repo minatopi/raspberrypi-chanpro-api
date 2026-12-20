@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T21:34:23.146620+00:00",
+  "last_updated": "2026-12-20T00:28:29.236416+00:00",
   "count": 100,
   "posts": [
     {
@@ -23,8 +23,8 @@
     {
       "title": "「chanpro-gather(ちゃんプロ専用投稿サイト)」",
       "like": 105,
-      "views": 1136,
-      "status": "old"
+      "views": 1138,
+      "status": "updated"
     },
     {
       "title": "「円グラフを作成！【完全自作】」",
@@ -101,8 +101,8 @@
     {
       "title": "「YouTube(重すぎ)」",
       "like": 8,
-      "views": 120,
-      "status": "old"
+      "views": 121,
+      "status": "updated"
     },
     {
       "title": "「前前前世　RADWIMPS【サウンドプログラミング】」",
@@ -431,8 +431,8 @@
     {
       "title": "「INMU KING　やじゅまん【サウンドプログラム】」",
       "like": 2,
-      "views": 11,
-      "status": "old"
+      "views": 13,
+      "status": "updated"
     },
     {
       "title": "「YouTubeプロフィール習得」",
@@ -599,8 +599,8 @@
     {
       "title": "「IT・テクノロジー RSSニュース」",
       "like": 0,
-      "views": 0,
-      "status": "old"
+      "views": 1,
+      "status": "updated"
     }
   ]
 }
