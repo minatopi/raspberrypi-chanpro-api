@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T22:02:25.654542+00:00",
+  "last_updated": "2026-12-26T02:29:33.618996+00:00",
   "count": 100,
   "posts": [
     {
@@ -22,9 +22,9 @@
     },
     {
       "title": "「chanpro-gather(ちゃんプロ専用投稿サイト)」",
-      "like": 105,
-      "views": 1149,
-      "status": "old"
+      "like": 106,
+      "views": 1152,
+      "status": "updated"
     },
     {
       "title": "「円グラフを作成！【完全自作】」",
@@ -197,8 +197,8 @@
     {
       "title": "「画面共有プログラム（実験）【完全AI生成】」",
       "like": 4,
-      "views": 74,
-      "status": "old"
+      "views": 76,
+      "status": "updated"
     },
     {
       "title": "「Spotify風音楽共有プログラム(作成中)」",
@@ -599,8 +599,8 @@
     {
       "title": "「IT・テクノロジー RSSニュース」",
       "like": 0,
-      "views": 1,
-      "status": "old"
+      "views": 2,
+      "status": "updated"
     }
   ]
 }
