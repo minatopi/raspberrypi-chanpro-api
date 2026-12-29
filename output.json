@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T10:25:40.280168+00:00",
+  "last_updated": "2026-12-29T18:13:17.918489+00:00",
   "count": 100,
   "posts": [
     {
@@ -24,7 +24,7 @@
       "title": "「chanpro-gather(ちゃんプロ専用投稿サイト)」",
       "like": 111,
       "views": 1187,
-      "status": "updated"
+      "status": "old"
     },
     {
       "title": "「円グラフを作成！【完全自作】」",
@@ -138,7 +138,7 @@
       "title": "「ライブ2D」",
       "like": 6,
       "views": 50,
-      "status": "updated"
+      "status": "old"
     },
     {
       "title": "「立方体【完全自作】」",
@@ -198,7 +198,7 @@
       "title": "「画面共有プログラム（実験）【完全AI生成】」",
       "like": 4,
       "views": 79,
-      "status": "updated"
+      "status": "old"
     },
     {
       "title": "「Spotify風音楽共有プログラム(作成中)」",
